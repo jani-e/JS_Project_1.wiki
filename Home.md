@@ -20,5 +20,5 @@ Design and implement a simple TO-DO list application.
 * You may also use drop-down menus and check boxes
 * You can implement a counter that shows the number of open items in the list
 * Try to come up with some meaningful way to hide and show elements in the app.
-* If you wish, you can also use the drag & drop functionality of HTML5 in the list
+* If you wish, you can also use the drag & drop functionality of HTML5 in the list https://www.w3schools.com/html/html5_draganddrop.asp
 * You can implement buttons (also shown at the bottom of the image) that only display active or completed tasks
