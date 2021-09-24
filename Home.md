@@ -6,7 +6,7 @@ This is a school project for learning JavaScript.
 
 Design and implement a simple TO-DO list application.
 
-# Project requirements
+## Project requirements
 
 **Application requirements:**
 * The items entered in the field are assembled into a list on the page by pressing the button.
