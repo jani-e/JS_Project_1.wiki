@@ -1,6 +1,8 @@
 # Welcome to the JS_Project_1 wiki!
 
-## Project
+This is a school project for learning JavaScript.
+
+## JavaScript Project
 
 Design and implement a simple TO-DO list application.
 
