@@ -12,7 +12,7 @@ Design and implement a simple TO-DO list application.
 * <strike>The items entered in the field are assembled into a list on the page by pressing the button.</strike>
 * <strike>The content of the input fields must be checked for blank as well as incorrect (eg too short) content</strike>
 * <strike>Incorrect content in the input field causes an error message as well as an incorrect field highlighting (eg red border).</strike>
-* It must be possible to remove elements from the list <strike>and mark the task as done</strike>
+* <strike>It must be possible to remove elements from the list and mark the task as done</strike>
 * <strike>The application CSS and JavaScript must be specified in an external CSS file</strike>
 * <strike>The information in the list is stored in a browser, eg localstorage</strike>
 
