@@ -24,6 +24,7 @@ Design and implement a simple TO-DO list application.
 * <strike>You can implement buttons (also shown at the bottom of the image) that only display active or completed tasks</strike>
 
 **Extras**
+* <strike>CSS blur window</strike>
 * <strike>Add trim(). Use case: "    " goes through and adds empty todo item</strike>
 * CSS/JS menu to change background image
 * CSS add hover style to buttons
