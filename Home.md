@@ -26,3 +26,4 @@ Design and implement a simple TO-DO list application.
 **Extras**
 * <strike>Add trim(). Use case: "    " goes through and adds empty todo item</strike>
 * CSS/JS menu to change background image
+* CSS add hover style to buttons
