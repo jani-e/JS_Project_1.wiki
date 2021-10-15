@@ -17,14 +17,14 @@ Design and implement a simple TO-DO list application.
 * <strike>The information in the list is stored in a browser, eg localstorage</strike>
 
 **Additional functions:**
-* You may also use drop-down menus and check boxes
+* <strike>You may also use drop-down menus and check boxes</strike>
 * <strike>You can implement a counter that shows the number of open items in the list</strike>
-* Try to come up with some meaningful way to hide and show elements in the app.
+* <strike>Try to come up with some meaningful way to hide and show elements in the app.</strike>
 * If you wish, you can also use the drag & drop functionality of HTML5 in the list https://www.w3schools.com/html/html5_draganddrop.asp
 * <strike>You can implement buttons (also shown at the bottom of the image) that only display active or completed tasks</strike>
 
 **Extras**
 * <strike>CSS blur window</strike>
 * <strike>Add trim(). Use case: "    " goes through and adds empty todo item</strike>
-* CSS/JS menu to change background image
-* CSS add hover style to buttons
+* <strike>CSS/JS menu to change background image</strike>
+* <strike>CSS add hover style to buttons</strike>
